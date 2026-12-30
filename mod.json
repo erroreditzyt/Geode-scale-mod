@@ -1,0 +1,12 @@
+{
+	"geode": "6.2.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "erroreditzyt.one-side-scale",
+	"name": "One Side Scale",
+	"version": "1.0.0",
+	"developer": "erroreditzyt",
+	"description": "Scale editor objects from one side while the other side stays put.",
+	"tags": ["editor", "utility"]
+}
